@@ -1,0 +1,47 @@
+.scene-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.scene-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 4px;
+}
+.scene-header h2 {
+  margin: 0;
+  font-size: 22px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.scene-header .scene-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.scene-header textarea {
+  background: transparent;
+  border-color: transparent;
+  padding: 4px 6px;
+  font-size: 14px;
+  color: var(--color-text-dim);
+  min-height: 40px;
+}
+.scene-header textarea:focus {
+  border-color: var(--color-border);
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.scene-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px;
+}
